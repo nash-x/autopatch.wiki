@@ -8,10 +8,10 @@ The directory structure of autopatch is as follows:
 autopatch
 -backup
 -patches
-__init__.py
+____init____.py
 
 #How to use
-What you need to do is put your patches in "patches" folder, and run "# python __init__.py"
+What you need to do is put your patches in "patches" folder, and run "# python ____init____.py"
 
 
 when run it, it will do following things:
